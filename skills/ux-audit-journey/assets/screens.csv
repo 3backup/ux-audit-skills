@@ -1,1 +1,1 @@
-dowod_id,sciezka,krok,produkt,wersja,data,urzadzenie,viewport,metoda,jezyk,wejscie,stan_przed,akcja,stan_po,adres_bez_danych,plik_lub_ramka,ograniczenie,wniosek_id
+evidence_id,journey,step,product,version,date,device,viewport,method,language,entry,state_before,action,state_after,redacted_url,file_or_frame,limitation,finding_id

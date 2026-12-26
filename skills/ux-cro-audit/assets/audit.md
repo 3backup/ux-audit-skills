@@ -1,33 +1,33 @@
-# Karta audytu [produkt i data]
+# Audit record [product and date]
 
-## Ustalenia
-- Decyzja, którą ma umożliwić audyt, odbiorca i wynik biznesowy
-- Użytkownik, zadanie, początek, koniec, alternatywy, urządzenia i języki
-- Wersja odniesienia, aktywna propozycja, kryteria odbioru i ograniczenia
-- Dozwolone źródła, okres, wyłączenia, miejsce pracy, odbiorcy i prawa zapisu
-- Zatwierdzony zakres, data i proponowane materiały
+## Agreement
+- Decision to support, audience and business outcome
+- User, task, entry, end, alternatives, devices and languages
+- Baseline, active proposal, acceptance criteria and constraints
+- Authorized sources, period, exclusions, workspace, viewers and write access
+- Confirmed scope, date and proposed deliverables
 
-| Nr etapu | Wybrany | Wymagane wejście | Dostęp i ograniczenia | Wynik i link | Stan i kolejny krok |
+| Stage | Selected | Required input | Access and limits | Result and link | Status and next step |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## Rejestr
-| ID D | Typ dowodu | Data, zakres i wersja | Źródło i lokalizator | Metoda, jednostka i próba | Co potwierdza | Czego nie rozstrzyga |
+## Evidence and decisions
+| E ID | Evidence type | Date, scope and version | Source and location | Method, unit and sample | Supports | Cannot establish |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-| ID W | Krok | Problem lub mocna strona | Dowody D | Wpływ na użytkownika i biznes | Pewność i powód | Alternatywne wyjaśnienie |
+| F ID | Step | Issue or strength | Evidence IDs | User and business impact | Confidence and reason | Alternative explanation |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-| ID R i W | Priorytet | Rekomendacja | Nakład i zależności | Rola | Warunek odbioru | Test, licznik i mianownik |
+| R and F IDs | Priority | Recommendation | Effort and dependencies | Role | Acceptance criterion | Test, numerator and denominator |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-## Kontrola przed oddaniem
-- [ ] Wybrane etapy mają wynik albo opis niedostępnej próby. Każdy materiał ma datę i wersję.
-- [ ] Obserwacje, agregaty, relacje, hipotezy i niewiadome są oznaczone. Każdy wniosek prowadzi do dowodu.
-- [ ] Rozbieżności mają właściciela decyzji. Zmiany mają historię, powód i warunek powrotu.
-- [ ] Zachowano działające elementy. Sprawdzono alternatywną ścieżkę, błąd i powrót w zakresie badania.
-- [ ] Usunięto dane identyfikujące osoby. Sprawdzono materiały w widoku odbiorcy oraz wersje i cele linków.
-- [ ] Zapisano co działa, co wymaga zmiany, czego nie sprawdzono i jak ocenić wynik po wdrożeniu.
+## Handoff
+- [ ] Every selected stage has results or a documented gap. Every file has a date and version.
+- [ ] Observations, aggregates, accounts, hypotheses and unknowns are labeled. Each finding links to evidence.
+- [ ] Each conflict has a decision owner. Changes include history, rationale and a condition for revisiting them.
+- [ ] Working features were preserved. Alternative routes, errors and returns were tested within scope.
+- [ ] Personal identifiers were removed. The recipient view, versions and link targets were checked.
+- [ ] The record explains what works, what needs to change, what remains untested and how to measure impact.

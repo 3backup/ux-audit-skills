@@ -17,11 +17,9 @@ Choose one command. The first installs the full set in your project. The second 
 
 ## Start a review
 
-Use `$ux-cro-audit` in Codex or `/ux-cro-audit` in Claude Code. The procedures and templates are written in Polish. The agent should answer in your language. English and Polish example prompts follow.
+Use `$ux-cro-audit` in Codex or `/ux-cro-audit` in Claude Code. All instructions, templates, examples and tool messages are in English. You can ask the agent to respond in your preferred language.
 
 > Review the booking journey from choosing a class to confirming a seat. First recommend a numbered scope and wait for my selection. Use only the files I provide.
-
-> Oceń drogę od wyboru zajęć do potwierdzenia miejsca. Najpierw zaproponuj zakres i poczekaj na mój wybór. Pracuj tylko na dostarczonych plikach.
 
 For a focused review, invoke the relevant skill directly.
 
@@ -43,11 +41,13 @@ For a focused review, invoke the relevant skill directly.
 
 Give your agent the [property brief](skills/ux-cro-audit/examples/property-funnel/brief.md) and [three static views](skills/ux-cro-audit/examples/property-funnel/views.html). Ask it to trace the enquiry without submitting anything. Use the [test scenarios](skills/ux-cro-audit/examples/checks.md) to review the result after the exercise.
 
-Run the closed-funnel calculator with Python 3 from a checkout. The sample should produce entry-to-click rates of 11.25% and 30%. Use one row per ordered step and comparable cohort, with no person identifiers.
+Run the closed-funnel calculator with Python 3 from a checkout. The sample should produce entry-to-click rates of 11.25% and 30%. Use one row per ordered step and comparable cohort, with no person identifiers. The first step has no previous step. Its previous-step fields and rates with a zero denominator show `n/d`. A missing count fails validation. The calculator still accepts the same four input fields. If you reuse earlier templates, map the screen and accessibility columns by position and check their new English headers and status labels.
 
 ```sh
 python3 skills/ux-audit-analytics/scripts/funnel.py skills/ux-audit-analytics/assets/funnel.csv
 ```
+
+The calculator’s tab-separated output uses English column labels in the original order. If a spreadsheet reads the previous labels, update its mapping before importing. Keep existing audit IDs and cross-references when migrating a report.
 
 The optional [PDF check](skills/ux-audit-review/scripts/check_pdf.py) requires Python 3 and `pypdf`. It checks structure locally without requesting web links. Review rendered pages, link meaning and viewer access separately. Exit codes are 0 for no flagged issues, 1 for manual review and 2 for an incomplete check.
 

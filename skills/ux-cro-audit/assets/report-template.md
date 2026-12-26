@@ -1,30 +1,30 @@
-# [Zadanie użytkownika] · [produkt]
+# [User task] · [Product]
 
-[Data i wersja] · [zakres, autor i odbiorca zgodnie z ustaleniami]
+[Date and version] · [Scope, author and audience]
 
-## Decyzja dla zespołu
-[Co zmienić w pierwszej kolejności, jaki fakt to uzasadnia, co zachować, co wymaga decyzji biznesowej.]
+## Team decision
+[What to change first, why, what to keep and which business decision is outstanding.]
 
-## Zakres i miara sukcesu
-[Badany wariant, urządzenia, wejścia, okres, źródła, wyłączenia i ograniczenia. Wynik biznesowy oraz osobno wskaźnik pośredni.]
+## Scope and success measure
+[Version, devices, entry points, period, sources, exclusions and limitations. Separate business outcomes from proxy measures.]
 
-## Droga użytkownika
-[Dla każdej kluczowej decyzji pokaż zrzut z podpisem, datą i linkiem. Dodaj porównywalną propozycję, gdy jest w zakresie. Wyjaśnij zmianę i podaj, jak ją sprawdzić.]
+## User journey
+[For each decision include a captioned, dated screenshot and source link. Add a comparable proposal where agreed. Explain how to check the change.]
 
-| ID i krok | Problem | Dowód | Wpływ | Pewność | Rekomendacja | Walidacja |
+| ID and step | Problem | Evidence | Impact | Confidence | Recommendation | Validation |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-## Punkty odniesienia
-[Zestaw to samo zadanie u konkurentów, wzorce do próby i ograniczenia porównania. Pomiń sekcje spoza zlecenia.]
+## Benchmarks
+[Compare the same task across competitors. Suggest patterns to test and explain limitations. Omit sections outside scope.]
 
-## Kolejność wdrożenia
-| Priorytet i ID | Decyzja lub działanie | Odpowiedzialna rola | Nakład | Zależność | Kryterium odbioru |
+## Implementation order
+| Priority and ID | Decision or action | Responsible role | Effort | Dependency | Acceptance criterion |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## Jak sprawdzić efekt
-[Neutralne zadanie, warunki startu, sukces i miejsce zatrzymania próby. Miara bazowa, licznik, mianownik, segment, porównywalny okres i czynniki zakłócające. Kto potwierdzi wynik końcowy.]
+## How to measure the outcome
+[Neutral task, starting conditions, success and stopping point. Baseline, numerator, denominator, segment, comparable period, confounders and who verifies the final result.]
 
-## Dowody i ograniczenia
-[Linki do aktywnej tablicy, prezentacji i źródeł z identyfikatorami. Oddzielne wyniki testów, pytania otwarte i metodyka w aneksie. Usuń wskazówki redakcyjne przed przekazaniem.]
+## Evidence and limits
+[Link the active board, presentation and sources by ID. Include test results, open questions and methods in an appendix. Remove editing instructions before delivery.]

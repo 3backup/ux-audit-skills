@@ -1,13 +1,14 @@
-# Pomiar [zadanie]
-[Właściwość, wersja, zakres dat, strefa, rzeczywiste pokrycie, filtry, wykluczenia, metoda dostępu]
+# Measurement [task]
+[Property, version, dates, time zone, actual coverage, filters, exclusions and access method]
 
-| Krok | Obecny sygnał i warunek | Jednostka i okno | Czego nie mierzy | Proponowany sygnał | Próba kontrolna |
+| Step | Current signal and trigger | Unit and window | Blind spot | Proposed signal | Control test |
 |---|---|---|---|---|---|
 | | | | | | |
 
-| Segment | Krok | Liczba | Poprzedni krok | Przejście | Brak przejścia | Od wejścia | Źródło |
+| Segment | Step | Count | Previous count | Transition rate | Missing transitions | Rate from entry | Source |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-**Wynik biznesowy** [licznik, mianownik, właściciel potwierdzenia, zasada deduplikacji i osobny wskaźnik pośredni].
-**Porównanie po zmianie** [porównywalne okresy, zmiany ruchu i dostępności, wykluczenia, zagrożenia dla interpretacji].
+**Business outcome** [numerator, denominator, verifier, deduplication rule and separate proxy metric].
+
+**Post-change comparison** [comparable periods, traffic and inventory changes, exclusions and risks to interpretation].

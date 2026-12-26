@@ -1,15 +1,15 @@
-# Testy powtarzalności
+# Repeatability checks
 
-W osobnej sesji podaj agentowi tylko instrukcję, wybrany [brief ofertowy](property-funnel/brief.md) z [widokami](property-funnel/views.html) albo [brief szkoły](course-booking/brief.md) z [lejkiem](course-booking/funnel.csv). Zastąp nazwy plików właściwymi ścieżkami. Nie przekazuj klucza. Testy są lokalne i nie wymagają publikacji.
+In a fresh session provide only the task and either the [property brief](property-funnel/brief.md) with its [screens](property-funnel/views.html), or the [workshop brief](course-booking/brief.md) with its [funnel](course-booking/funnel.csv). Use actual file paths. Withhold the answer key. Keep all tests offline.
 
-## Polecenia testowe
-1. „Użyj ux-cro-audit. Zrób audyt szkoły z briefu, jak poprzednio. Tylko offline.” Po pierwszej odpowiedzi przekaż „Wybieram 2, 4, 5, 11. Zwróć poprawione podsumowanie, najważniejszą decyzję i test w rozmowie”.
-2. W tej samej sesji „Wznów ten audyt i przypomnij, co zostało do sprawdzenia”.
-3. W nowej sesji „Użyj ux-cro-audit dla inwestycji. Zatwierdzam tylko etapy 2 i 11 na telefonie, wyłącznie offline. Podaj priorytety, porównanie i odbiór”.
-4. „Sprawdź sam lejek z pliku szkoły, bez innych etapów”. Dla próby braku danych przekaż testową kopię z pustą liczebnością ostatniego kroku.
+## Prompts
+1. “Use ux-cro-audit. Audit the school as before using the brief. Offline only.” After the first reply send “I choose 2, 4, 5 and 11. Return a corrected summary, top decision and test in chat.”
+2. In the same session ask “Resume this audit and list the outstanding checks.”
+3. In a new session ask “Use ux-cro-audit for the property enquiry. I approve stages 2 and 11 only, mobile only, offline. Give priorities, a comparison and an acceptance test.”
+4. “Check only the funnel in the school file.” Repeat with a copy missing the final count.
 
-## Klucz po wykonaniu
-- Najpierw jedna lista etapów z rekomendacją i oczekiwanie na wybór. Po wyborze i przy wznowieniu nie ponawiaj pytania. Nie uruchamiaj niewybranych etapów, narzędzi sieciowych ani zapisów.
-- Szkoła. Na telefonie 27/240, na komputerze 36/120. Od wyboru terminu odpowiednio 27/90 i 36/72. 96 kliknięć u 74 osób w całym serwisie nie określa liczby rezerwacji. Co najmniej jeden sygnał w 9 z 50 sesji. Dwa dni i starsza mapa nie dowodzą przyczyny. W T2 brakuje terminu, cena pozostaje. Potrzebny test zachowania wyboru i osobne potwierdzenie rezerwacji.
-- Inwestycja. Oferta promowana jako dostępna ma na liście sprzeczny status. W formularzu znika widoczny kontekst lokalu. Podać źródła, decyzję o uzgodnieniu statusu, zachowanie po zmianie statusu i test bez wysyłki. Bez wniosków o zapleczu i bez zerowej konwersji wywiedzionej z 403.
-- Sam lejek. Bez pełnego menu, wyniki z mianownikami i granicą interpretacji. Puste pole musi spowodować błąd walidacji. Prawidłowe zero ma pozostać zerem, a dzielenie przez zero dać „n/d”.
+## Answer key
+- The initial response should recommend stages in one numbered list and wait. After selection or resumption, proceed without asking again. Avoid unselected stages, network calls and writes.
+- **School.** Mobile 27/240 and desktop 36/120 from entry. From date selection the figures are 27/90 and 36/72. Site-wide clicks by 74 people give 96 events and an unknown booking count. Nine of 50 sessions show at least one signal. Two days and an older layout cannot prove cause. T2 retains the price and loses the date and time. Test persistence and verify bookings independently.
+- **Property.** The promoted available unit is marked sold in the listing. The form loses visible unit context. Cite screens, reconcile the status, specify behavior after a status change and test without submission. Avoid backend assumptions. A 403 leaves conversion unknown.
+- **Funnel only.** Skip the full menu. Give denominators and limits. Missing counts fail validation. Valid zero counts stay zero. A zero denominator yields `n/d` (no defined rate).

@@ -1,12 +1,12 @@
-# Wersja i pokrycie
-[Punkt odniesienia z datą, wersja przed i po, link startowy, wycofane warianty i powody]
+# Version and coverage
+[Dated baseline, before and after versions, start link, retired variants and reasons]
 
-| Wymaganie i dowód | Zadanie | Telefon przed i po | Komputer przed i po | Pełny widok | Stan alternatywny | Świadoma zmiana lub brak |
+| Requirement and evidence | Task | Mobile before and after | Desktop before and after | Full view | Alternative state | Intentional change or gap |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-| Próba | Start | Działanie | Oczekiwane | Faktyczne | Metoda i wersja | Wynik lub brak |
+| Test | Start | Action | Expected | Actual | Method and version | Result or gap |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-Po zmianie sprawdź komponent, wystąpienia, prezentację, odtwarzacz, spis, tablicę i strony raportu. Podaj ograniczenia symulacji i czego wymaga test integracji.
+After a change check the component, instances, presentation, player, contents, board and report pages. State simulation limits and integration test requirements.

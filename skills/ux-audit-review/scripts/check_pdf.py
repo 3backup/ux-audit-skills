@@ -1,4 +1,4 @@
-"""Odczytaj PDF lokalnie. Podaj strony i rodzaj problemu bez ujawniania treści."""
+"""Inspect a PDF locally. Report page numbers and issue types without revealing content."""
 import argparse
 import sys
 from collections import Counter
@@ -14,7 +14,7 @@ def inspect(path):
     issues = []
     page_ids = {page.indirect_reference.idnum for page in pages if page.indirect_reference}
     if not pages:
-        issues.append("Brak stron.")
+        issues.append("No pages.")
     named = reader.named_destinations
 
     def valid_page(no):
@@ -41,15 +41,15 @@ def inspect(path):
             else:
                 stats["bookmarks"] += 1
                 if not valid_page(reader.get_destination_page_number(item)):
-                    issues.append(f'Zakładka {stats["bookmarks"]} bez potwierdzonej strony.')
+                    issues.append(f'Bookmark {stats["bookmarks"]} has no verified page.')
 
     count_outline(reader.outline)
     for num, page in enumerate(pages, 1):
         content = page.extract_text() or ""
         if not content.strip():
-            issues.append(f"Strona {num}. Sprawdź brak warstwy tekstowej.")
+            issues.append(f"Page {num}. Check for a missing text layer.")
         elif "\ufffd" in content:
-            issues.append(f"Strona {num}. Znak zastępczy w tekście.")
+            issues.append(f"Page {num}. Replacement character in text.")
         annotations = page.get("/Annots")
         for annotation in (annotations.get_object() if annotations else []):
             link = annotation.get_object()
@@ -59,7 +59,7 @@ def inspect(path):
             act = link.get("/A")
             act = act.get_object() if act else {}
             kind = act.get("/S")
-            label = f'Strona {num}, odsyłacz {stats["links"]}.'
+            label = f'Page {num}, link {stats["links"]}.'
             if kind == "/URI":
                 stats["external"] += 1
                 uri = str(act.get("/URI", ""))
@@ -74,13 +74,13 @@ def inspect(path):
                 except ValueError:
                     ok = False
                 if not ok or not uri.isprintable() or any(c.isspace() for c in uri):
-                    issues.append(f"{label} Adres wymaga kontroli.")
+                    issues.append(f"{label} Check the URL.")
             elif kind == "/GoTo" or (not kind and "/Dest" in link):
                 stats["internal"] += 1
                 if not valid_target(act.get("/D", link.get("/Dest"))):
-                    issues.append(f"{label} Niepotwierdzony cel wewnętrzny.")
+                    issues.append(f"{label} Unverified internal destination.")
             else:
-                issues.append(f"{label} Akcja wymaga ręcznej kontroli.")
+                issues.append(f"{label} Check the action manually.")
     return stats, issues
 
 
@@ -91,16 +91,16 @@ def main():
     try:
         stats, issues = inspect(args.pdf)
     except ImportError:
-        print("Kontrola niepełna. Sprawdź dostępność pypdf w używanym Pythonie.", file=sys.stderr)
+        print("Check incomplete. Verify that pypdf is available in this Python environment.", file=sys.stderr)
         return 2
     except Exception as exc:
-        print(f"Kontrola niepełna ({type(exc).__name__}). Sprawdź plik w czytniku.", file=sys.stderr)
+        print(f"Check incomplete ({type(exc).__name__}). Open the file in a PDF viewer.", file=sys.stderr)
         return 2
-    print(f'Strony {stats["pages"]}, zakładki {stats["bookmarks"]}, odsyłacze {stats["links"]}, '
-          f'wewnętrzne {stats["internal"]}, zewnętrzne {stats["external"]}.')
+    print(f'Pages {stats["pages"]}, bookmarks {stats["bookmarks"]}, links {stats["links"]}, '
+          f'internal {stats["internal"]}, external {stats["external"]}.')
     for problem in issues:
         print(problem)
-    print("Oceń ręcznie render, trafność celów i dostęp. Adresów zewnętrznych nie otwierano.")
+    print("Manually check rendering, destination relevance and access. No external URLs were opened.")
     return 1 if issues else 0
 
 

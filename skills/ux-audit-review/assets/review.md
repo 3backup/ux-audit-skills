@@ -1,17 +1,17 @@
-# Odbiór [wersja]
-[Werdykt, zakres przeglądu, najważniejsza decyzja i dowód]
+# Review [version]
+[Verdict, scope, key decision and evidence]
 
-| Miejsce i teza | Źródło i data | Werdykt | Ryzyko dla decyzji | Proponowana korekta | Powtórna próba |
+| Location and claim | Source and date | Verdict | Decision risk | Proposed correction | Retest |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## Zgodność materiałów
-| Element | Stan odniesienia | Tablica | Aktywny projekt | Raport | Co odświeżyć |
+## Cross-check deliverables
+| Item | Baseline | Board | Active design | Report | Refresh needed |
 |---|---|---|---|---|---|
 | | | | | | |
 
-- Co zachować
-- Co poprawić przed przekazaniem
-- Co wymaga decyzji właściciela
-- Jakie twierdzenia pozostają hipotezami
-- Co sprawdzono ponownie po korekcie
+- What to keep
+- What to fix before handoff
+- What the owner must decide
+- Which claims remain hypotheses
+- What was rechecked after revision

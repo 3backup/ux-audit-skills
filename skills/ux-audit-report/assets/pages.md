@@ -1,14 +1,14 @@
-# Plan stron
-[Odbiorca, decyzja do podjęcia, format, źródło edytowalne, data zamknięcia danych i wersja projektu]
+# Page plan
+[Audience, decision, format, editable source, data cutoff and design version]
 
-| Strona lub sekcja | Teza | Dowód D | Wariant przed i po | Dane i jednostka | Rekomendacja R | Link docelowy | Sprawdzono |
+| Page or section | Claim | Evidence E | Before and after | Data and unit | Recommendation R | Destination | Verified |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-## Odbiór wydania
-- [ ] Podsumowanie można zrozumieć bez znajomości narzędzi.
-- [ ] Porównania są czytelne, aktywne i dotyczą tego samego kroku.
-- [ ] Wniosek, rekomendacja, test i źródło tworzą jeden ciąg.
-- [ ] Każdy materiał ma ustalone prawa użycia, zakres i datę.
-- [ ] Numeracja, polskie znaki, zakładki i odsyłacze sprawdzone.
-- [ ] Zapisano lokalizację, wersję, wynik sprawdzenia kopii i ograniczenia.
+## Release checks
+- [ ] The summary makes sense without tool knowledge.
+- [ ] Comparisons are legible, current and cover the same step.
+- [ ] Findings connect recommendations, tests and sources.
+- [ ] Usage rights, scope and dates are clear for all assets.
+- [ ] Numbering, characters, bookmarks and links were checked.
+- [ ] Destination, version, copy verification and limitations are recorded.

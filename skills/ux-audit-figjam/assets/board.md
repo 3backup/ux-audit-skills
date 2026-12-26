@@ -1,11 +1,11 @@
-# Plan tablicy [zadanie i data]
-- Start · decyzja, zakres, legenda typów dowodów, trzy skróty i aktywna wersja
-- Dowody · źródła biznesowe, ścieżki, benchmark, pomiar i ograniczenia
-- Projekt · priorytety, próby, prototypy, otwarte decyzje
-- Archiwum · poprzednie warianty i daty
+# Board plan [task and date]
+- Start · decision, scope, evidence key, three shortcuts and active version
+- Evidence · business sources, journeys, benchmark, measurement and limitations
+- Design · priorities, tests, prototypes and open decisions
+- Archive · earlier variants and dates
 
-| Sekcja | Krok i stan | Karta i dowód | Plik, ramka lub link | Podpis i ograniczenie | Powrót |
+| Section | Step and state | Card and evidence | File, frame or link | Caption and limit | Return link |
 |---|---|---|---|---|---|
 | | | | | | |
 
-**Karta decyzji R** [co zrobić] · **W** [co zaobserwowano] · **D** [źródło i data] · **Hipoteza** [spodziewany efekt] · **Odbiór** [próba i sukces]
+**Recommendation R** [action] · **Finding F** [observation] · **Evidence E** [source and date] · **Hypothesis** [expected outcome] · **Acceptance** [test and success]

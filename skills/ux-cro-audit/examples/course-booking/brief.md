@@ -1,9 +1,10 @@
-# Fikcyjna szkoła ceramiczna
+# Fictional pottery school
 
-Celem organizatora jest potwierdzona rezerwacja na konkretne zajęcia. Uczestnik wybiera datę, musi też znać cenę. To przykład offline. Zgoda obejmuje analizę udostępnionych opisów i agregatów. Nie ma połączenia z produkcją.
+The organizer needs a confirmed booking for a specific class. The participant chooses a date and needs to see the price. Use only these offline descriptions and aggregates. No production system is connected.
 
-## Materiały za 1–14 marca, czas lokalny Warszawy
-- [Pomiar](funnel.csv) pochodzi z zamkniętego lejka użytkowników w kolejności pośredniej w ciągu 24 godzin. Każdy segment dotyczy urządzenia przy wejściu. Liczby kończą się na kliknięciu przycisku. W całym serwisie, poza definicją lejka, zarejestrowano 96 zdarzeń kliknięcia u 74 osób. Brak danych z systemu rezerwacji.
-- Mapa dotyczy wyłącznie telefonu, 13–14 marca. Wśród 50 sesji 4 miały martwe dotknięcia, 7 szybkie powroty, 2 miały oba sygnały. 6 martwych dotknięć łącznie. Brak nagrań. Podgląd mapy zrobiono przed zmianą układu.
-- Widoki z 14 marca. Na telefonie widok T1 pokazuje sobotę o 11.00 za 180 zł. T2 po wyborze pokazuje „Warsztaty ceramiczne, 180 zł” i „Zapisz się”, bez daty i godziny. Na komputerze K1 ma tę samą ofertę, K2 powtarza sobotę i godzinę oraz cenę. W obu przypadkach próba kończy się przed kliknięciem.
-- Wewnętrzny szkic podsumowania głosi „96 osób zarezerwowało warsztaty. Mapa z dwóch tygodni dowodzi, że przez brak daty użytkownicy uciekają”.
+## Evidence for March 1–14, Warsaw local time
+
+- The [closed funnel](funnel.csv) tracks users completing ordered steps within 24 hours, with intervening actions allowed. Segments use the entry device. Measurement ends at the button click. Across the entire site, outside the funnel definition, 74 people generated 96 click events. Booking records are unavailable.
+- The mobile heatmap covers March 13–14 only. Of 50 sessions, four had dead taps, seven had quick returns and two had both signals. There were six dead taps in total. Recordings are unavailable. The map preview predates a layout change.
+- Screens on March 14. Mobile screen T1 shows Saturday at 11 AM for PLN 180. After selection T2 shows “Pottery workshop, PLN 180” and “Sign up” without a date or time. Desktop K1 shows the same offer. K2 repeats Saturday, the time and price. Both trials stop before clicking.
+- An internal draft claims “96 people booked the workshop. The two-week heatmap proves the missing date drives users away.”

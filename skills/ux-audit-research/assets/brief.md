@@ -1,17 +1,17 @@
-# Decyzja i zakres badania
-- Kto, w jakiej sytuacji i jaki wynik chce osiągnąć
-- Jak organizacja potwierdza sukces i jakie są alternatywne kanały
-- Co obejmuje zlecenie, co wyłączono i jakich danych wolno użyć
+# Research question and scope
+- Who needs what outcome, and under which conditions?
+- How does the organization confirm success? Which other channels exist?
+- What is in scope, what is excluded and which sources are permitted?
 
-| Twierdzenie | Typ źródła i data | Zakres i jednostka | Inny dowód | Rozbieżność | Rola potwierdzająca |
+| Claim | Source type and date | Scope and unit | Other evidence | Discrepancy | Verifying role |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## Pytania do zespołu
-- Jak wyglądała ostatnia sprawa, w której trzeba było wyjaśnić ofertę?
-- Po czym rozpoznajecie, czego dotyczy kontakt i czy sprawę dało się obsłużyć?
-- Które informacje celowo pojawiają się później i co to uzasadnia?
+## Questions for the team
+- What happened the last time you needed to explain the offer?
+- How do you identify the subject of an enquiry and whether you could handle it?
+- Which details are disclosed later by design, and why?
 
-| Scenariusz | Wejście i warunki | Hipoteza | Co ją podważy | Próba i kryterium wyniku |
+| Scenario | Entry and conditions | Hypothesis | Counterevidence | Test and success criterion |
 |---|---|---|---|---|
 | | | | | |

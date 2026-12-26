@@ -1,15 +1,15 @@
-# Wybrane etapy przy instalacji samego skilla głównego
+# Running selected stages with the main skill alone
 
-Przestrzegaj zatwierdzonego zakresu. Instalacja zależności, logowanie i udostępnianie materiałów wymagają odpowiednich uprawnień. Korzystaj z karty dowodów i szablonu raportu. Przy niepełnym dostępie wskaż, co udało się sprawdzić.
+Respect the confirmed scope. Check permission for installing tools, signing in or sharing materials. Use the audit record and report template. Describe what you could verify with the available access.
 
-1. **Kontekst.** Ustal zadanie użytkownika i sposób potwierdzenia wyniku biznesowego. Sprawdź spójność briefu, oferty i dokumentów według identyfikatora, daty i jednostki. Wskaż, kto rozstrzygnie rozbieżności.
-2. **Ścieżka.** Gdy oba urządzenia są w zakresie, zacznij od telefonu. Sprawdź główną stronę, wejście bezpośrednie, inny wybór, brak wyników, powrót i korektę błędu. Zapisz stan przed i po akcji. Zakończ przed rzeczywistą wysyłką.
-3. **Konkurencja.** Porównaj tę samą decyzję w trzech konkurencyjnych ofertach. Uzasadnij wybór, zapisz różnice w dostępie, zrzut, źródło i działanie. Dla wzorca zaproponuj test.
-4. **Analityka.** Sprawdź jednostkę, segment, faktyczne daty, kolejność i okno czasowe. W zamkniętym lejku podziel liczebność kroku osobno przez liczebność poprzedniego kroku oraz wejścia. Przy zerowym mianowniku pomiń dzielenie. Brak danych oznacza niewiadomą. Potwierdzenie biznesowe wymaga osobnego dowodu.
-5. **Zachowanie.** Dopasuj mapy do wersji widoku. Rozdziel sygnały i sesje. Odejmuj część wspólną tylko wtedy, gdy jest znana. Podaj inne wyjaśnienie i próbę odtworzenia.
-6. **Dostępność.** Opisz próbę. Zbadaj klawiaturę, fokus, kolejność odczytu, błędy i alternatywy gestów. Dla pełnego audytu WCAG użyj właściwych kryteriów, wykaż luki i nie rozszerzaj wniosków z próby na cały serwis.
-7. **Wydajność.** Użyj procedury ze skilla głównego. Porównaj te same środowiska i ustal, kiedy pierwszy raz można wykonać zadanie.
-8. **Tablica.** Połącz wnioski ze źródłami, ekranami, testami i aktualną wersją. Oznacz archiwum. Bez dostępu do edycji przygotuj lokalny plan.
-9. **Projekt.** Zestaw równoważne widoki. Sprawdź zachowanie wyboru, alternatywy, błąd i powrót. Oddziel inspekcję warstw, próbę interakcji i rzeczywisty wynik biznesowy.
-10. **Raport.** Zacznij od najważniejszej decyzji. Dodaj dowód, niepewność, nakład, odpowiedzialność, kryterium odbioru i miernik. W PDF sprawdź render każdej strony oraz cele odsyłaczy.
-11. **Recenzja.** Niezależnie przelicz wartości istotne dla decyzji. Porównaj daty i warianty materiałów. Podaj poprawkę, dowód i brakujące sprawdzenie.
+1. **Research.** Define the task and how the business confirms success. Match claims across the brief, offer and documents by ID, date and unit. Assign conflicts to a decision owner.
+2. **Journey.** Start on mobile when both devices are selected. Check home, direct entry, a second choice, zero results, return and error recovery. Record before and after states. Stop before live submission.
+3. **Benchmark.** Compare the same decision at three competitors. Explain selection and access differences. Save the source, screen and action. Propose a test.
+4. **Analytics.** Check unit, segment, actual dates, order and time window. Divide each closed funnel step by the previous count and separately by the entry count. Skip zero denominators. Missing data remains unknown. Verify business outcomes independently.
+5. **Behavior.** Match maps to screen versions. Separate signals and sessions. Subtract overlap only when known. Consider competing explanations and try to reproduce the signal.
+6. **Accessibility.** Describe the sample. Test keyboard, focus, reading order, error handling and gesture alternatives. For a full WCAG review use the applicable criteria, document gaps and limit conclusions to tested coverage.
+7. **Performance.** Follow the main skill. Compare identical conditions and determine when the task first becomes possible.
+8. **Board.** Link findings to sources, screens, tests and active designs. Mark archives. Without edit access supply a local plan.
+9. **Design.** Compare equivalent screens. Check retained choices, alternatives, errors and return. Distinguish layer inspection, interaction tests and actual business results.
+10. **Report.** Lead with the decision. Include evidence, uncertainty, effort, responsibility, acceptance and a metric. Inspect every PDF page and link destination.
+11. **Review.** Independently recalculate consequential metrics. Compare dates and versions. Provide corrections, evidence and missing checks.

@@ -20,6 +20,21 @@ def run(*args):
 
 
 class ReleaseTest(unittest.TestCase):
+    def test_public_language_regressions(self):
+        # Catch known regressions. Review the full distribution for language as well.
+        for f in [ROOT / "README.md", *SKILLS.rglob("*")]:
+            if f.is_file() and f.suffix in {".md", ".yaml", ".html", ".csv", ".py"}:
+                self.assertNotRegex(f.read_text(), r"(?i)[\u0105\u0107\u0119\u0142\u0144\u015b\u017a\u017c]", str(f))
+        sample = EXAMPLES / "property-funnel/views.html"
+        html = sample.read_text()
+        self.assertIn('lang="en"', html)
+        self.assertIn("Sold", html)
+        for anchor in re.findall(r'href="#([^"]+)"', html):
+            self.assertIn(f'id="{anchor}"', html)
+        screens = SKILLS / "ux-audit-journey/assets/screens.csv"
+        self.assertTrue(screens.read_text().startswith("evidence_id,journey,step,"))
+        self.assertIn("Check incomplete", run("-S", PDF, "absent.pdf").stderr)
+
     def test_collection(self):
         sections = json.loads((ROOT / "skills.sh.json").read_text())["groupings"]
         found = [n for s in sections for n in s["skills"]]
@@ -47,12 +62,16 @@ class ReleaseTest(unittest.TestCase):
         with (SKILLS / "ux-audit-accessibility/assets/wcag22.csv").open() as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 55)
-        self.assertEqual(len({r["kryterium"] for r in rows}), 55)
-        self.assertEqual({r["wynik"] for r in rows}, {"niezweryfikowane"})
+        self.assertEqual(len({r["criterion"] for r in rows}), 55)
+        self.assertEqual({r["result"] for r in rows}, {"unverified"})
 
     def test_course_funnel(self):
         output = run(CALC, EXAMPLES / "course-booking/funnel.csv")
         self.assertEqual(output.returncode, 0)
+        self.assertEqual(output.stdout.splitlines()[0].split("\t"), [
+            "Segment", "Step", "users", "From previous step", "Did not reach step", "From entry",
+        ])
+        self.assertIn("mobile\tclick", output.stdout)
         self.assertIn("27\t30.00%\t63\t11.25%", output.stdout)
         self.assertIn("36\t50.00%\t36\t30.00%", output.stdout)
 

@@ -1,3 +1,3 @@
-# Fikcyjna inwestycja Pod Lipą
+# Fictional Linden Court development
 
-Kupujący chce sprawdzić dostępność lokalu A i zapytać o niego. Zespół chce otrzymywać jednoznaczne zapytania. Źródłem jest [zapis widoków](views.html) na telefonie w tym samym dniu. Widoki odczytano kolejno po przejściu ze strony głównej do oferty, a potem do formularza. Zgoda obejmuje wyłącznie badanie materiałów lokalnych. GA4 zwraca 403, bez eksportu. Clarity, CRM i zaplecze są poza dostępem. Formularz to demonstracja.
+A buyer wants to check whether Unit A is available and ask about it. The team needs enquiries that identify the unit. The [mobile screens](views.html) were captured on the same day, following the home page to the listing and then the enquiry form. Only the supplied offline files are in scope. GA4 returns 403 and no export is available. Clarity, the CRM and the backend are inaccessible. The form is a demo.

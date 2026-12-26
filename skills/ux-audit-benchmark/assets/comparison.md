@@ -1,12 +1,12 @@
-# Jedno zadanie w kilku produktach
-[Decyzja, ograniczenie, urządzenie i jednolity punkt zatrzymania próby]
+# One task across products
+[Decision, constraint, device and common stopping point]
 
-| Produkt i powód doboru | Etap | Co można ustalić | Jaką akcję można wykonać | Koszt lub utrata kontekstu | Zrzut, adres i data | Ograniczenia |
+| Product and rationale | Step | Information available | Available action | Cost or lost context | Screenshot, URL and date | Limits |
 |---|---|---|---|---|---|---|
-| Badany produkt | | | | | | |
-| Alternatywa A | | | | | | |
-| Alternatywa B | | | | | | |
-| Alternatywa C | | | | | | |
+| Product under review | | | | | | |
+| Alternative A | | | | | | |
+| Alternative B | | | | | | |
+| Alternative C | | | | | | |
 
-## Wniosek
-[Co zachować, co przetestować, co przemawia przeciw, kryterium walidacji. Osobno inspiracje spoza rynku.]
+## Conclusion
+[What to preserve, what to test, counterevidence and validation criterion. Separate inspiration from other markets.]
