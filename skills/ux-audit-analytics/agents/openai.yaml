@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversion funnel"
+  short_description: "Recalculate funnel steps and check measurement gaps"
+  default_prompt: "Use $ux-audit-analytics to help with this task. Analyze GA4 or PostHog funnels, entry pages and segments."

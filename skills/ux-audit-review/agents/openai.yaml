@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit review"
+  short_description: "Verify claims, active versions, writing and PDF links"
+  default_prompt: "Use $ux-audit-review to help with this task. Review a UX audit before handoff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Before and after"
+  short_description: "Translate audit findings into a testable Figma prototype"
+  default_prompt: "Use $ux-audit-redesign to help with this task. Turn UX audit evidence into editable before and after comparisons and a clickable prototype in Figma."

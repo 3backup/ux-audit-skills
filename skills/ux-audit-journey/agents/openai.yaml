@@ -1,0 +1,4 @@
+interface:
+  display_name: "User journey audit"
+  short_description: "Trace a task across mobile and desktop screens"
+  default_prompt: "Use $ux-audit-journey to help with this task. Trace a real user journey with screenshots, alternate entry points, mobile and desktop comparisons, error states, forms, navigation and retained choices."

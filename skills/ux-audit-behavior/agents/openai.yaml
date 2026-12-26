@@ -1,0 +1,4 @@
+interface:
+  display_name: "Behavior signals"
+  short_description: "Interpret heatmaps, dead clicks and quick returns"
+  default_prompt: "Use $ux-audit-behavior to help with this task. Investigate Clarity or PostHog heatmaps, scroll reach, dead clicks, quick backs and masked recordings."

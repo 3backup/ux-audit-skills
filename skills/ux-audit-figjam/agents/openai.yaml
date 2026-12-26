@@ -1,0 +1,4 @@
+interface:
+  display_name: "FigJam evidence board"
+  short_description: "Connect UX audit evidence and decisions in FigJam"
+  default_prompt: "Use $ux-audit-figjam to help with this task. Organize a FigJam research board with linked screens, heatmaps, funnel definitions, sources, findings and prototype decisions."

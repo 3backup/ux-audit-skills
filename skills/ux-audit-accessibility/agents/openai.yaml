@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessibility review"
+  short_description: "Review WCAG 2.2 A and AA across complete user tasks"
+  default_prompt: "Use $ux-audit-accessibility to help with this task. Review accessibility across a user journey with a WCAG 2.2 A and AA matrix, manual keyboard and assistive technology tests, documents, evidence and retest steps."

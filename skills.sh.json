@@ -1,0 +1,31 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Plan and investigate",
+      "skills": [
+        "ux-cro-audit",
+        "ux-audit-research",
+        "ux-audit-journey",
+        "ux-audit-benchmark"
+      ]
+    },
+    {
+      "title": "Measure and verify",
+      "skills": [
+        "ux-audit-analytics",
+        "ux-audit-behavior",
+        "ux-audit-accessibility"
+      ]
+    },
+    {
+      "title": "Design and handoff",
+      "skills": [
+        "ux-audit-figjam",
+        "ux-audit-redesign",
+        "ux-audit-report",
+        "ux-audit-review"
+      ]
+    }
+  ]
+}

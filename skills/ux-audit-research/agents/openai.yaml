@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit brief"
+  short_description: "Check the offer and identify research questions"
+  default_prompt: "Use $ux-audit-research to help with this task. Turn a UX research brief, service documents and sales feedback into testable questions, a source comparison and a prioritized list of user tasks."

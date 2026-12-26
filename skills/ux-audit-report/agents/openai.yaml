@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client audit report"
+  short_description: "Write an actionable UX audit report with acceptance tests"
+  default_prompt: "Use $ux-audit-report to help with this task. Create a client-facing UX and CRO audit report with comparable screenshots, priorities, acceptance criteria, measurement plan, editable source and PDF."

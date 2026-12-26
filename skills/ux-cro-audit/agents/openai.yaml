@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX and conversion audit"
+  short_description: "Choose scope and coordinate a complete UX and CRO audit"
+  default_prompt: "Use $ux-cro-audit to help with this task. Plan a UX/UI and conversion audit from a brief."

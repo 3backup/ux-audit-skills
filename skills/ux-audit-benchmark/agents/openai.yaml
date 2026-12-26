@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX benchmarking"
+  short_description: "Compare a single task across competing products"
+  default_prompt: "Use $ux-audit-benchmark to help with this task. Compare how competing products support the same user decision."
